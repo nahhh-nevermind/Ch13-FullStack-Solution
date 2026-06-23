@@ -10,7 +10,7 @@ import axios from 'axios';
 import { useAuth } from '../stores/auth';
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || 'https://ch12-booksapi-solution-a672.onrender.com',
+  baseURL: import.meta.env.VITE_API_BASE_URL,
   timeout: 10_000,
 });
 
